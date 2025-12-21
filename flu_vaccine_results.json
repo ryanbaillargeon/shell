@@ -1,0 +1,34 @@
+{
+  "search_time": "2025-12-21T19:17:16.596332",
+  "postal_codes_searched": [
+    "M5V",
+    "M4W",
+    "M6K"
+  ],
+  "providers": {
+    "shoppers": {
+      "provider": "Shoppers Drug Mart",
+      "url": "https://shoppersdrugmart.medmeapp.com/schedule/groups/flu?province=ON",
+      "status": "Check website directly",
+      "accessible": true
+    },
+    "rexall": {
+      "provider": "Rexall",
+      "url": "https://rexall.medmeapp.com/schedule",
+      "status": "HTTP 503",
+      "accessible": false
+    }
+  },
+  "ontario_locator": [
+    {
+      "postal_code": "M5V",
+      "url": "https://www.ontario.ca/vaccine-locations/?postalCode=M5V",
+      "status": "Check website for locations"
+    },
+    {
+      "postal_code": "M6K",
+      "url": "https://www.ontario.ca/vaccine-locations/?postalCode=M6K",
+      "status": "Check website for locations"
+    }
+  ]
+}
